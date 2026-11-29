@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Puff Rails</title>
+<meta name="description" content="Puff Rails is a calm train-track building game in a soft felt world. Click felt pieces together, close the loop, and conductor Panpan drives the train. For iPhone, iPad and Apple TV.">
+<meta property="og:title" content="Puff Rails">
+<meta property="og:description" content="Build soft felt train tracks, close the loop, and ride along with conductor Panpan.">
+<meta property="og:image" content="https://merfinn.github.io/puffrails-site/images/og.jpg">
+<link rel="icon" href="images/icon.png">
+<link rel="apple-touch-icon" href="images/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;800;900&display=swap" rel="stylesheet">
+<style>
+  :root { --bg:#fbf3e6; --panel:#fffaf2; --line:#ead9c0; --fg:#3d3333; --dim:#6f6262; --coral:#e9736f; --blue:#3366d1; --mint:#3f9a5b; }
+  @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --bg:#221d1b; --panel:#2d2724; --line:#4a3f39; --fg:#f6eee4; --dim:#c9bcae; --coral:#f08c88; --blue:#8fb0ff; --mint:#7fd197; } }
+  :root[data-theme="dark"] { --bg:#221d1b; --panel:#2d2724; --line:#4a3f39; --fg:#f6eee4; --dim:#c9bcae; --coral:#f08c88; --blue:#8fb0ff; --mint:#7fd197; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:600 18px/1.55 Nunito,ui-rounded,system-ui,sans-serif; }
+  img { max-width:100%; display:block; }
+  .hero img { width:100%; aspect-ratio:3840/1646; object-fit:cover; }
+  main { max-width:1120px; margin:auto; padding:32px max(16px,env(safe-area-inset-right,0px)) 56px max(16px,env(safe-area-inset-left,0px)); display:grid; gap:48px; }
+  .intro { display:flex; gap:22px; align-items:center; }
+  .intro img { width:112px; height:112px; border-radius:26px; flex:none; box-shadow:0 8px 20px #0002; }
+  h1 { font:900 clamp(36px,6vw,58px)/1.05 Nunito,sans-serif; margin:0 0 8px; color:var(--coral); }
+  h2 { font:900 30px/1.2 Nunito,sans-serif; margin:0 0 14px; text-wrap:balance; }
+  p { margin:0; max-width:66ch; }
+  .lead { color:var(--dim); font-size:21px; }
+  .cta { display:inline-block; margin:18px 12px 0 0; padding:14px 24px; border-radius:16px; background:var(--coral); color:#fff; font-weight:900; text-decoration:none; }
+  .cta.alt { background:var(--panel); color:var(--coral); border:2px solid var(--coral); }
+  .shots { display:grid; grid-template-columns:repeat(auto-fit,minmax(180px,1fr)); gap:14px; }
+  .shots img { border-radius:18px; border:1px solid var(--line); }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:14px; }
+  .card { background:var(--panel); border:1px solid var(--line); border-radius:20px; padding:22px; min-width:0; }
+  .card h3 { margin:0 0 8px; font:900 21px Nunito,sans-serif; }
+  .card p { color:var(--dim); font-size:16px; }
+  .tag { display:inline-block; background:var(--coral); color:#fff; border-radius:999px; padding:1px 10px; font-size:13px; margin-left:6px; vertical-align:middle; }
+  .tv { border-radius:20px; overflow:hidden; border:1px solid var(--line); }
+  .safe { background:var(--panel); border:2px solid var(--mint); border-radius:20px; padding:22px; }
+  .safe h2 { color:var(--mint); }
+  .safe ul { margin:8px 0 0; padding-left:22px; color:var(--dim); }
+  footer { border-top:1px solid var(--line); padding-top:18px; color:var(--dim); font-size:15px; display:flex; flex-wrap:wrap; gap:8px 20px; }
+  a { color:var(--coral); }
+  @media (max-width:560px) { .intro { flex-direction:column; align-items:flex-start; } }
+</style>
+</head>
+<body>
+<div class="hero"><img src="images/header.jpg" alt="Conductor Panpan the red panda drives a felt steam train along a quilted track with a loop-the-loop and plush friends riding along"></div>
+<main>
+  <section class="intro">
+    <img src="images/icon.png" alt="Puff Rails app icon: Panpan in a conductor cap">
+    <div>
+      <h1>Puff Rails</h1>
+      <p class="lead">A calm train-track game in a soft felt world. Click felt pieces together, close the loop, and conductor Panpan drives the train all the way round.</p>
+      <a class="cta" href="https://apps.apple.com/app/id6840620395">Get it on the App Store</a>
+      <a class="cta alt" href="https://gist.github.com/merfinn/8309f98ff757dd13d759c23cbb6d98d9">Help &amp; support</a>
+    </div>
+  </section>
+
+  <section>
+    <h2>Build, close the loop, ride</h2>
+    <div class="shots">
+      <img src="images/shot1.jpg" alt="Build a train track and close the loop">
+      <img src="images/shot2.jpg" alt="Loop-the-loops for big builders">
+      <img src="images/shot3.jpg" alt="A new track every day">
+      <img src="images/shot4.jpg" alt="Copy the little model">
+    </div>
+  </section>
+
+  <section>
+    <h2>Ways to play</h2>
+    <div class="grid">
+      <div class="card"><h3>Build the Track</h3><p>Rebuild 9 little model tracks with flat loops, hills and towers. Earn up to three stars, or ask for a hint.</p></div>
+      <div class="card"><h3>My Track</h3><p>Build anything you like, save it, and open it again later.</p></div>
+      <div class="card"><h3>Extreme Builders <span class="tag">NEW</span></h3><p>Six big tracks with loop-the-loops where the train rides upside down.</p></div>
+      <div class="card"><h3>Daily Track <span class="tag">NEW</span></h3><p>A new model track every day. Each one earns a badge, and badges unlock the Rainbow Arch, Flower Curve and Lantern.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>On the big screen too</h2>
+    <p class="lead" style="margin-bottom:16px">One purchase plays on iPhone, iPad and Apple TV. On the TV, the Siri Remote moves between pieces and "Turn view" walks the camera round the board.</p>
+    <div class="tv"><img src="images/tv.jpg" alt="Puff Rails on Apple TV: the train rides a felt loop-the-loop"></div>
+  </section>
+
+  <section class="safe">
+    <h2>Made for little hands, and for parents</h2>
+    <ul>
+      <li>No tracking of any kind: no advertising identifier, no analytics, no third-party SDKs.</li>
+      <li>No ads and no in-app purchases. One price, everything included.</li>
+      <li>No account and no data collected. The app never connects to the internet.</li>
+      <li>Calm music with separate switches for music and sounds. Works offline.</li>
+    </ul>
+  </section>
+
+  <footer>
+    <span>© 2026 Merve Kavaklioglu</span>
+    <a href="https://gist.github.com/merfinn/4a924d3504326defbd9932d9c7368eb5">Privacy policy</a>
+    <a href="https://gist.github.com/merfinn/8309f98ff757dd13d759c23cbb6d98d9">Support</a>
+  </footer>
+</main>
+</body>
+</html>
